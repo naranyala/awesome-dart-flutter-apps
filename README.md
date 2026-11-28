@@ -232,6 +232,8 @@ If you only install a handful of open-source apps from this list, these are the 
 
 ### Tasks & To-Do
 
+- **[Trayzero](https://github.com/roman10/trayzero)** — Getting Things Done app with guided inbox processing, Weekly Review and on-device task storage. `GPL-3.0` · Android, iOS · [F-Droid](https://f-droid.org/packages/app.cleartray/) · *active*
+
 - **[ntodotxt](https://github.com/tmaegel/ntodotxt)** — Manages your `todo.txt` file locally or over WebDAV (e.g. Nextcloud). `MIT` · Android, iOS · *active*
 - **[Everyday Tasks](https://github.com/jenspfahl/everydaytasks)** — Track, log and schedule recurring everyday tasks. `GPL-3.0` · Android, iOS · *active*
 - **[Zest](https://github.com/darkmoonight/Zest)** — Material You task manager with categories, subtasks, tags, a 365-day heatmap and actionable notifications. `MIT` · Android · *active*
